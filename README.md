@@ -15,6 +15,8 @@
 | [FaultReplay Agent](https://github.com/hhxx6666/faultreplay-agent) | **缩减** · 在回放预算内缩减能复现同一断言失败的事件序列，导出 pytest 回归 | [运行离线回放示例](https://github.com/hhxx6666/faultreplay-agent#verify-the-corridor-light-regression) |
 | [Upgrade Rehearsal](https://github.com/hhxx6666/upgrade-rehearsal) | **演练** · 在隔离的 Docker Compose 里验证 Immich 升级路径，按 SHA-256 校验选定原图 | [读一份真实的集成验证报告](https://github.com/hhxx6666/upgrade-rehearsal/blob/main/docs/docker-demo/report.md) |
 
+用同一对 Tektronix 实测上升沿跑两个工具。RailTrace 检查阈值间的延时，TraceLab 按 2.5 V 上升沿对齐并标出超差区间。两个示例都附采样来源、完整设置和离线报告。 [RailTrace 实测时序](https://github.com/hhxx6666/railtrace/blob/1308288025daa7402fa3946f83c8513392c77131/examples/scope-mdo3024/README.md) · [TraceLab 实测对比](https://github.com/hhxx6666/tracelab-csv/blob/05a43f488a10d67bd2f0864ecaa7d2538ae3f63d/samples/tektronix-mdo3024/README.md)
+
 这四个项目串起来就是一条链：采集 → 对齐 → 缩减 → 演练。都采用 MIT 协议，并附测试套件与 CI。如果这些工具对你的工作有帮助，欢迎给对应仓库点个 Star；遇到处理不了的采样或日志格式，也欢迎开 Issue，并附上能复现问题的最小样例。
 
 ### 另外几个，纯属好玩
