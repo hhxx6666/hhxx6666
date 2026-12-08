@@ -40,4 +40,10 @@ Both waveform tools share the same measured Tektronix MDO3024 rising-edge pair �
 - [glanceproof](https://github.com/hhxx6666/glanceproof) — 主动视觉工作台：首帧证据不足时让相机换个角度，再把答案挂到支撑它的那一帧上。
 - [touch-to-act](https://github.com/hhxx6666/touch-to-act) — 触觉试探实验：三只等重的不透明杯，靠试探判断里面什么在动，并对照不同的试探预算。
 
+## Contact
+
+Questions, corrections, or a capture/log that these tools cannot parse yet: **[2548130664@qq.com](mailto:2548130664@qq.com)**, or open an Issue in the relevant repository with a minimal sample.
+
+有疑问、要纠错，或者有工具解析不了的采样与日志，都可以发邮件到 **[2548130664@qq.com](mailto:2548130664@qq.com)**；也可以在对应仓库开 Issue，附上能复现的最小样例。
+
 <sub>Currently focused on making the four tooling repos above into things an engineer can adopt in five minutes. Issues, minimal sample files, and corrections are welcome in each repository's Issue tracker — especially from people who actually run bench measurements.</sub>
