@@ -16,7 +16,7 @@ Both waveform tools share the same measured Tektronix MDO3024 rising-edge pair �
 ### Also just for fun
 
 - [weiqi-ai](https://github.com/hhxx6666/weiqi-ai) — Zero-dependency browser Go (Weiqi) AI with live win-rate chart, teaching hints, SGF review, and optional KataGo bridge. [Play online](https://hhxx6666.github.io/weiqi-ai/)
-- [glanceproof](https://github.com/hhxx6666/glanceproof) — Active vision workbench: request a new camera view when the first frame is insufficient and ground answers in bounding-box citations.
+- [glanceproof](https://github.com/hhxx6666/glanceproof) — Active vision workbench: request a new camera view when the first frame is insufficient and ground answers in bounding-box citations. [Open the offline demo](https://hhxx6666.github.io/glanceproof/)
 - [touch-to-act](https://github.com/hhxx6666/touch-to-act) — Tactile probing simulation: distinguish hidden contents inside matched-weight opaque cups across probe budgets and planners.
 
 ---
@@ -37,7 +37,7 @@ Both waveform tools share the same measured Tektronix MDO3024 rising-edge pair �
 用同一对 Tektronix 实测上升沿跑两个工具。RailTrace 检查阈值间的延时，TraceLab 按 2.5 V 上升沿对齐并标出超差区间。两个示例都附采样来源、完整设置和离线报告。[RailTrace 实测时序](https://github.com/hhxx6666/railtrace/blob/main/examples/scope-mdo3024/README.md) · [TraceLab 实测对比](https://github.com/hhxx6666/tracelab-csv/blob/main/samples/tektronix-mdo3024/README.md)
 
 - [weiqi-ai](https://github.com/hhxx6666/weiqi-ai) — 浏览器里的围棋 AI，支持胜率估算、教学提示和 SGF 复盘。[在线试玩](https://hhxx6666.github.io/weiqi-ai/)
-- [glanceproof](https://github.com/hhxx6666/glanceproof) — 主动视觉工作台：首帧证据不足时让相机换个角度，再把答案挂到支撑它的那一帧上。
+- [glanceproof](https://github.com/hhxx6666/glanceproof) — 主动视觉工作台：首帧证据不足时让相机换个角度，再把答案挂到支撑它的那一帧上。[打开离线演示](https://hhxx6666.github.io/glanceproof/)
 - [touch-to-act](https://github.com/hhxx6666/touch-to-act) — 触觉试探实验：三只等重的不透明杯，靠试探判断里面什么在动，并对照不同的试探预算。
 
 ## Contact
